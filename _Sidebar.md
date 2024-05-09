@@ -20,7 +20,7 @@
         - [To ACS][acs]
     - [Request examples][examples]
     - [Response examples][r_examples]
-  - [Tasks endpoint](Tasks endpoint)
+  - [Tasks endpoint][tasks]
 
 [config]: https://github.com/google-marketing-solutions/topic-mine/wiki/The-config.json-file
 [auth_params]: https://github.com/google-marketing-solutions/topic-mine/wiki/Authentication-params
@@ -38,3 +38,4 @@
 [acs]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BACS%5D-body-params-for-output-configuration
 [examples]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BContent%5D-Request-examples
 [r_examples]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BContent%5D-Response-examples
+[tasks]: https://github.com/google-marketing-solutions/topic-mine/wiki/Tasks-endpoint
