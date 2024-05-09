@@ -18,7 +18,8 @@
       - Output config
         - [To SA360 or DV360][sa_dv]
         - [To ACS][acs]
-    - [Request examples](Request examples)
+    - [Request examples][examples]
+    - [Response examples][r_examples]
   - [Tasks endpoint](Tasks endpoint)
 
 [config]: https://github.com/google-marketing-solutions/topic-mine/wiki/The-config.json-file
@@ -35,3 +36,5 @@
 [s_ss]: https://github.com/google-marketing-solutions/topic-mine/wiki/Second-term-from-Search-Scout
 [sa_dv]: https://github.com/google-marketing-solutions/topic-mine/wiki/To-SA360-or-DV360
 [acs]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BACS%5D-body-params-for-output-configuration
+[examples]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BContent%5D-Request-examples
+[r_examples]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BContent%5D-Response-examples
