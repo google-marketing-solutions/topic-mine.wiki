@@ -1,7 +1,7 @@
 - [Home](Home)
 - Project setup
   - [The config.json file](The config.json file)
-  - [Authentication params](Authentication params)
+  - [Authentication params](auth_params)
   - [Deployment](Deployment)
   - [Create a recurring job with Cloud Scheduler] (Create a recurring job with Cloud Scheduler)
 - API Reference
@@ -20,3 +20,5 @@
         - [To ACS](To ACS)
     - [Request examples](Request examples)
   - [Tasks endpoint](Tasks endpoint)
+
+[auth_params]: https://github.com/google-marketing-solutions/topic-mine/wiki/Authentication-params
