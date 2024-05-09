@@ -1,24 +1,35 @@
 - [Home](Home)
 - Project setup
-  - [The config.json file](The config.json file)
+  - [The config.json file][config]
   - [Authentication params][auth_params]
-  - [Deployment](Deployment)
-  - [Create a recurring job with Cloud Scheduler] (Create a recurring job with Cloud Scheduler)
+  - [Deployment][deployment]
+  - [Create a recurring job with Cloud Scheduler] [scheduler]
 - API Reference
-  - [Content endpoint](Content endpoint)
-    - [Query params](Query params)
-    - [Body params](Body params)
+  - [Content endpoint][content]
+    - [Query params][query_params]
+    - [Body params][body_params]
       - First term source config
-        - [From Google Sheets](From Google Sheets)
-        - [From BigQuery](From BigQuery)
+        - [From Google Sheets][gs]
+        - [From BigQuery][bq]
       - Second term source config
-        - [From Google Sheets](From Google Sheets)
-        - [From Google Trends](From Google Trends)
-        - [From Search Scout](From Search Scout)
+        - [From Google Sheets][s_gs]
+        - [From Google Trends][s_gt]
+        - [From Search Scout][s_ss]
       - Output config
         - [To SA360 or DV360](To SA360 or DV360)
         - [To ACS](To ACS)
     - [Request examples](Request examples)
   - [Tasks endpoint](Tasks endpoint)
 
+[config]: https://github.com/google-marketing-solutions/topic-mine/wiki/The-config.json-file
 [auth_params]: https://github.com/google-marketing-solutions/topic-mine/wiki/Authentication-params
+[deployment]: https://github.com/google-marketing-solutions/topic-mine/wiki/Deployment
+[scheduler]: https://github.com/google-marketing-solutions/topic-mine/wiki/Create-a-recurring-job-with-Cloud-Scheduler
+[content]: https://github.com/google-marketing-solutions/topic-mine/wiki/Content-endpoint
+[query_params]: https://github.com/google-marketing-solutions/topic-mine/wiki/Query-params
+[body_params]: https://github.com/google-marketing-solutions/topic-mine/wiki/Body-params
+[gs]: https://github.com/google-marketing-solutions/topic-mine/wiki/From-Google-Sheets
+[bq]: https://github.com/google-marketing-solutions/topic-mine/wiki/From-BigQuery
+[s_gs]: https://github.com/google-marketing-solutions/topic-mine/wiki/Second-term-from-Google-Sheets
+[s_gt]: https://github.com/google-marketing-solutions/topic-mine/wiki/Second-term-from-Google-Trends
+[s_ss]: https://github.com/google-marketing-solutions/topic-mine/wiki/Second-term-from-Search-Scout
