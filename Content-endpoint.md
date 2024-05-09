@@ -1,0 +1,3 @@
+- Main Topic Mine endpoint
+- Generates and exports content
+- Method: POST
