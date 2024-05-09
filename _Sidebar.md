@@ -3,7 +3,7 @@
   - [The config.json file][config]
   - [Authentication params][auth_params]
   - [Deployment][deployment]
-  - [Create a recurring job with Cloud Scheduler] [scheduler]
+  - [Create a recurring job with Cloud Scheduler][scheduler]
 - API Reference
   - [Content endpoint][content]
     - [Query params][query_params]
@@ -16,8 +16,8 @@
         - [From Google Trends][s_gt]
         - [From Search Scout][s_ss]
       - Output config
-        - [To SA360 or DV360](To SA360 or DV360)
-        - [To ACS](To ACS)
+        - [To SA360 or DV360][sa_dv]
+        - [To ACS][acs]
     - [Request examples](Request examples)
   - [Tasks endpoint](Tasks endpoint)
 
@@ -33,3 +33,5 @@
 [s_gs]: https://github.com/google-marketing-solutions/topic-mine/wiki/Second-term-from-Google-Sheets
 [s_gt]: https://github.com/google-marketing-solutions/topic-mine/wiki/Second-term-from-Google-Trends
 [s_ss]: https://github.com/google-marketing-solutions/topic-mine/wiki/Second-term-from-Search-Scout
+[sa_dv]: https://github.com/google-marketing-solutions/topic-mine/wiki/To-SA360-or-DV360
+[acs]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BACS%5D-body-params-for-output-configuration
