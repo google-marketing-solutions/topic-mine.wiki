@@ -5,7 +5,7 @@
   - [Deployment](Deployment)
   - [Create a recurring job with Cloud Scheduler] (Create a recurring job with Cloud Scheduler)
 - API Reference
-  - [/content](/content)
+  - [Content endpoint](Content endpoint)
     - [Query params](Query params)
     - [Body params](Body params)
       - First term source config
@@ -19,4 +19,4 @@
         - [To SA360 or DV360](To SA360 or DV360)
         - [To ACS](To ACS)
     - [Request examples](Request examples)
-  - [/tasks](/tasks)
+  - [Tasks endpoint](Tasks endpoint)
