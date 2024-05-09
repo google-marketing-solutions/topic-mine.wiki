@@ -30,7 +30,7 @@
 [query_params]: https://github.com/google-marketing-solutions/topic-mine/wiki/Query-params
 [body_params]: https://github.com/google-marketing-solutions/topic-mine/wiki/Body-params
 [gs]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BGoogle-Sheets%5D-Body-params-for-first-term-config
-[bq]: https://github.com/google-marketing-solutions/topic-mine/wiki/%BigQuery%5D-Body-params-for-first-term-config
+[bq]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BBigQuery%5D-Body-params-for-first-term-config
 [s_gs]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BGoogle-Sheets%5D-Body-params-for-second-term-config
 [s_gt]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BGoogle-Trends%5D-Body-params-for-second-term-config
 [s_ss]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BSearch-Scout%5D-Body-params-for-second-term-config
