@@ -1,14 +1,22 @@
-# Wiki Documentation
-
-## Getting Started
-- [Installation](Installation)
-- [Quick Start Guide](Quick-Start-Guide)
-
-## User Guide
-- [Basic Usage](Basic-Usage)
-- [Advanced Features](Advanced-Features)
-
-## API Reference
-### Authentication
-- [API Keys](API-Keys)
-- [OAuth](OAuth)
+- [Home](Home)
+- Project setup
+  - [The config.json file](The config.json file)
+  - [Authentication params](Authentication params)
+  - [Deployment](Deployment)
+  - [Create a recurring job with Cloud Scheduler] (Create a recurring job with Cloud Scheduler)
+- API Reference
+  - [/content](/content)
+    - [Query params](Query params)
+    - [Body params](Body params)
+      - First term source config
+        - [From Google Sheets](From Google Sheets)
+        - [From BigQuery](From BigQuery)
+      - Second term source config
+        - [From Google Sheets](From Google Sheets)
+        - [From Google Trends](From Google Trends)
+        - [From Search Scout](From Search Scout)
+      - Output config
+        - [To SA360 or DV360](To SA360 or DV360)
+        - [To ACS](To ACS)
+    - [Request examples](Request examples)
+  - [/tasks](/tasks)
