@@ -15,6 +15,7 @@ Google Cloud console -> APIs & Services -> Credentials -> + Create credentials -
     ```
 
     3. Check that you are in the right folder with the command `ls`. It should show just one file called `refresh_token_generator.py`
+
     4. Run the following command:
 
     ```bash
