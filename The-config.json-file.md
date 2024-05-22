@@ -1,4 +1,17 @@
-The `config.json` file contains important settings and credentials required for the program to function. You must duplicate the file `config.json.example`, rename it to `config.json` and then edit this file to include your specific information. Here is an example of the `config.json` file:
+The `config.json` file contains important settings and credentials required for the program to function. You must duplicate the file `config.json.example`, rename it to `config.json` and then edit this file to include your specific information. 
+
+To duplicate the file with the terminal:
+
+1. Open a terminal
+2. Navigate using the `cd` command to the root directory of the project
+3. Check that you are in the right folder with the command `ls`. It should show a list of files and directories, and among them you should see the `config.json.example` file
+4. Run the following command:
+
+```
+cp config.json.example config.json
+```
+
+Here is an example of the `config.json` file with the fields you will have to change:
 
 ```json
 {
