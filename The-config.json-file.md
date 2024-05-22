@@ -7,7 +7,7 @@ To duplicate the file with the terminal:
 3. Check that you are in the right folder with the command `ls`. It should show a list of files and directories, and among them you should see the `config.json.example` file
 4. Run the following command:
 
-```
+```bash
 cp config.json.example config.json
 ```
 
