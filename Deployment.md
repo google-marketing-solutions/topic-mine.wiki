@@ -1,7 +1,11 @@
 ## To deploy Topic Mine, follow these simple steps
 
-1. Clone the repository to your local machine.
-2. Set up `config.json` file
+1. Clone the repository to your local machine (if you haven't already)
+    1. For that, you need to have Git installed in your machine and run the following command in a terminal:
+    ```bash
+    git clone https://github.com/google-marketing-solutions/topic-mine
+    ```
+2. Set up `config.json` file (if you haven't already)
 3. Run the `deploy.sh` script:
     1. Open a terminal
     2. Navigate using the `cd` command to the root folder of the project.
