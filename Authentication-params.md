@@ -35,6 +35,6 @@ Usually at the top right of Google Ads console with a format similar to XXX-XXX-
 
 Follow instructions [here](https://developers.google.com/google-ads/api/docs/get-started/dev-token)
 
-## gemini_api_token
+## gemini_api_key
 
 Follow instructions [here](https://aistudio.google.com/app/apikey)
