@@ -18,4 +18,4 @@
     ```bash
     ./deploy.sh
     ```
-4. Share the spreadsheet(s) that are going to be used with the newly-created service account with edit permission (more details below)
+4. Share the spreadsheet(s) that are going to be used with the newly-created service account with edit permission. That service account is the one specified in the `config.json` file, and its full address can be retrieved from `Google Cloud Platform` -> `IAM & Admin` - > `Service Accounts` 
