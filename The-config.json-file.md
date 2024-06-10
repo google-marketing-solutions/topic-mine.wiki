@@ -16,11 +16,11 @@ Here is an example of the `config.json` file with the fields you will have to ch
 ```json
 {
     "advertiser": "Company or brand name.",
-    "project_id": "Google Cloud Platform proyect id to deploy Topic Mine.",
-    "project_region": "Google Cloud Platform proyect id to retrieve data from - e.g.: us-central1.",
-    "client_id": "Your client id - see Authentication params below.",
-    "client_secret": "Your client secret - see Authentication params below.",
-    "refresh_token": "Your refresh token - see Authentication params below.",
+    "project_id": "Google Cloud Platform project id to deploy Topic Mine - e.g.: my-project.",
+    "project_region": "Optional - Cloud region to deploy topic mine service to. Defaults to us-central1.",
+    "client_id": "Optional - use only if project-level authentication is preferred.",
+    "client_secret": "Optional - use only if project-level authentication is preferred.",
+    "refresh_token": "Optional - use only if project-level authentication is preferred.",
     "login_customer_id": "Your Google Ads customer id - see Authentication params below.",
     "google_ads_developer_token": "Your Google Ads developer token - see Authentication params below.",
     "gemini_api_token": "Your Gemini API token - see Authentication params below.",
