@@ -1,17 +1,6 @@
-The `config.json` file contains important settings and credentials required for the program to function. You must duplicate the file `config.json.example`, rename it to `config.json` and then edit this file to include your specific information. 
+This project requires a file called `config.json`, which contains important settings and credentials required for the program to function. There is a file included in the code called `config.json.example`. You can use that file as a baseline to change the parameters and then rename it to `config.json`.
 
-To duplicate the file with the terminal:
-
-1. Open a terminal
-2. Navigate using the `cd` command to the root directory of the project
-3. Check that you are in the right folder with the command `ls`. It should show a list of files and directories, and among them you should see the `config.json.example` file
-4. Run the following command:
-
-```bash
-cp config.json.example config.json
-```
-
-Here is an example of the `config.json` file with the fields you will have to change:
+Here is an explanation of the `config.json` file with all its possible fields. Note that some of them are optional and recommended to be skipped.
 
 ```json
 {
@@ -21,12 +10,26 @@ Here is an example of the `config.json` file with the fields you will have to ch
     "client_id": "Optional, recommended to skip - use only if project-level authentication is preferred.",
     "client_secret": "Optional, recommended to skip - use only if project-level authentication is preferred.",
     "refresh_token": "Optional, recommended to skip - use only if project-level authentication is preferred.",
-    "login_customer_id": "Your Google Ads customer id - see Authentication params below.",
-    "google_ads_developer_token": "Your Google Ads developer token - see Authentication params below.",
-    "gemini_api_token": "Your Gemini API token - see Authentication params below.",
-    "cloud_run_service": "Cloud run service name to be created, e.g: topic-mine.",
-    "service_account_name": "GCP service account name to be created, e.g: topic-mine-service-account.",
+    "login_customer_id": "Your Google Ads customer id - see Authentication params.",
+    "google_ads_developer_token": "Your Google Ads developer token - see Authentication params.",
+    "gemini_api_key": "Your Gemini API key - see Authentication params.",
+    "cloud_run_service": "Optional, recommended to skip - use only if another service name other than topic-mine is preferred.",
+    "service_account_name": "Optional, recommended to skip - use only if another service deployment region other than topic-mine-service-account is preferred.",
     "language": "Language to generate content. Supported values: ES, EN, PT.",
     "country": "Country for which the ads are for. E.g.: Mexico.",
+}
+```
+
+### Config.json file example
+
+```json
+{
+    "advertiser": "Super Store",
+    "project_id": "super-store-project",
+    "login_customer_id": "1234567891",
+    "google_ads_developer_token": "fkgen353vGGMaPPagfp",
+    "gemini_api_key": "egmaGMASglagsdlAGMeagEAmdgsAGM",
+    "language": "ES",
+    "country": "Argentina",
 }
 ```
