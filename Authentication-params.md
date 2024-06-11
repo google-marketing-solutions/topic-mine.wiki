@@ -2,13 +2,13 @@ This section explains how to obtain the keys and tokens required to run Topic Mi
 
 ### Parameters
 
-| Parameter       | Required | Description | 
-|-----------------|----------|-------------|
-|login_customer_id| Yes      | Google Ads customer ID, usually at the top right of Google Ads console with a format similar to XXX-XXX-XXXX. Copy without dashes or hyphens. |
-|google_ads_developer_token| Yes | To obtain, follow instructions [here](https://developers.google.com/google-ads/api/docs/get-started/dev-token).|
-|gemini_api_key| Yes | To obtain, follow instructions [here](https://aistudio.google.com/app/apikey).|
-|client_id and client_secret| No | Recommended to skip (not include in the config.json). Needed if you want to use project-level authentication, which is not recommended. To obtain, go to Google Cloud console -> APIs & Services -> Credentials -> + Create credentials -> OAuth Client ID -> Desktop app |
-|refresh_token| No | Recommended to skip (not include in the config.json). Needed if you want to use project-level authentication, which is not recommended. To obtain, follow steps below.|
+| Parameter                  | Required | Description | 
+|----------------------------|----------|-------------|
+|gemini_api_key              | Yes      | Required to use Gemini API. To obtain, follow instructions [here](https://aistudio.google.com/app/apikey). |
+|login_customer_id           | No       | Recommended to include. Required to use [Google Ads' Keyword Planner](https://ads.google.com/home/tools/keyword-planner/). If not included, Topic Mine will use Gemini to generate keywords, which might not yield as precise keywords as the Keyword Planner. Google Ads customer ID, usually at the top right of Google Ads console with a format similar to XXX-XXX-XXXX. Copy without dashes or hyphens. |
+|google_ads_developer_token  | No       | Recommended to include. Required to use [Google Ads' Keyword Planner](https://ads.google.com/home/tools/keyword-planner/). If not included, Topic Mine will use Gemini to generate keywords, which might not yield as precise keywords as the Keyword Planner. To obtain, follow instructions [here](https://developers.google.com/google-ads/api/docs/get-started/dev-token).|
+|client_id and client_secret | No       | Recommended to skip (not include in the config.json). Needed if you want to use project-level authentication, which is not recommended. To obtain, go to Google Cloud console -> APIs & Services -> Credentials -> + Create credentials -> OAuth Client ID -> Desktop app. |
+|refresh_token               | No       | Recommended to skip (not include in the config.json). Needed if you want to use project-level authentication, which is not recommended. To obtain, follow steps below. |
 
 refresh_token steps:
 
