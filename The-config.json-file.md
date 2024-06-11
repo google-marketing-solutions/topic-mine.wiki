@@ -26,8 +26,6 @@ Here is an explanation of the `config.json` file with all its possible fields. N
 {
     "advertiser": "Super Store",
     "project_id": "super-store-project",
-    "login_customer_id": "1234567891",
-    "google_ads_developer_token": "fkgen353vGGMaPPagfp",
     "gemini_api_key": "egmaGMASglagsdlAGMeagEAmdgsAGM",
     "language": "ES",
     "country": "Argentina",
