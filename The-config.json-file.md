@@ -14,7 +14,7 @@ Here is an explanation of the `config.json` file with all its possible fields. N
     "google_ads_developer_token": "Optional, recommended to include - Your Google Ads developer token, see Authentication params.",
     "gemini_api_key": "Your Gemini API key - see Authentication params.",
     "cloud_run_service": "Optional, recommended to skip - use only if another service name other than topic-mine is preferred.",
-    "service_account_name": "Optional, recommended to skip - use only if another service deployment region other than topic-mine-service-account is preferred.",
+    "service_account_name": "Optional, recommended to skip - use only if another service account name other than topic-mine-service-account is preferred.",
     "language": "Language to generate content. Supported values: ES, EN, PT.",
     "country": "Country for which the ads are for. E.g.: Mexico.",
 }
