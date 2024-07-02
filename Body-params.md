@@ -13,3 +13,5 @@
 | `generic_copies.headlines`      | No       | list(str) | List of generic headlines.                                                         |
 | `generic_copies.descriptions`   | No       | list(str) | List of generic descriptions.                                                      |
 | `enable_feature_extraction`     | No       | bool      | If true, Topic Mine will understand the products' descriptions and extract their main features to generate the content. If false or not present, it will use the products' descriptions as they are. Good to try both cases and see what works best for you. |
+| `url_validation`                | No       | str       | If `REMOVE_BROKEN_URLS`, URLs that don't return a 200 (OK), 301 or 302 (REDIRECT) status code will be removed and left blank. If `USE_DEFAULT_URL`, URLs that don't return a 200 (OK), 301 or 302 (REDIRECT) status code will be swapped for a default URL specified in the `default_url` parameter. |
+| `default_url`                   | If `url_validation` = `USE_DEFAULT_URL` | str | The default URL to use in case of any of the input URLs is broken |
