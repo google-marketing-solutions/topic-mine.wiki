@@ -17,7 +17,7 @@
         - [From Search Scout][s_ss]
       - Output config
         - [To SA360 or DV360][sa_dv]
-        - [To ACS][acs]
+        - [To ACS (DEPRECATED)][acs]
     - [Request examples][examples]
     - [Response examples][r_examples]
   - [Tasks endpoint][tasks]
