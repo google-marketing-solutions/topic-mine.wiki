@@ -1,3 +1,5 @@
+# **DEPRECATED**
+
 | Parameter             | Required | Type   | Description                                                                                    |
 |-----------------------|----------|--------|------------------------------------------------------------------------------------------------|
 | `spreadsheet_id`      | Yes      | string | Spreadsheet id to write output to                                                              |
