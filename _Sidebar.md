@@ -35,7 +35,7 @@
 [s_gt]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BGoogle-Trends%5D-Body-params-for-second-term-config
 [s_ss]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BSearch-Scout%5D-Body-params-for-second-term-config
 [sa_dv]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BSA360-or-DV360%5D-body-params-for-output-configuration
-[acs]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BACS%5D-Body-params-for-output-config
+[acs]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BACS-(DEPRECATED)%5D-Body-params-for-output-config
 [examples]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BContent%5D-Request-examples
 [r_examples]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BContent%5D-Response-examples
 [tasks]: https://github.com/google-marketing-solutions/topic-mine/wiki/Tasks-endpoint
