@@ -2,7 +2,8 @@
 - Project setup
   - [The config.json file][config]
   - [Authentication params][auth_params]
-  - [Deployment][deployment]
+  - [Code highlights][code_highlights]
+  - [Deployment / Running the project][deployment]
   - [Create a recurring job with Cloud Scheduler][scheduler]
 - API Reference
   - [Content endpoint][content]
@@ -24,6 +25,7 @@
 
 [config]: https://github.com/google-marketing-solutions/topic-mine/wiki/The-config.json-file
 [auth_params]: https://github.com/google-marketing-solutions/topic-mine/wiki/Authentication-params
+[code_highlights]: https://github.com/google-marketing-solutions/topic-mine/wiki/Code-highlights
 [deployment]: https://github.com/google-marketing-solutions/topic-mine/wiki/Deployment
 [scheduler]: https://github.com/google-marketing-solutions/topic-mine/wiki/Create-a-recurring-job-with-Cloud-Scheduler
 [content]: https://github.com/google-marketing-solutions/topic-mine/wiki/Content-endpoint
