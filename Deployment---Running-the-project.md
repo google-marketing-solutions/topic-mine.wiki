@@ -1,3 +1,5 @@
+This project has two running options. The first one is locally like any other Python project, running the script `main.py`. The second one is in GCP via Cloud Run.
+
 ### [Option 1] Run locally
 
 This running mode is intended for single time runs, runs with different parameters every time or for testing before deployment. If you are going to be running this project regularly with the same config, refer to Option 2.
