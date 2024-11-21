@@ -1,4 +1,4 @@
-This project has two running options. The first one is locally like any other Python project, running the script `main.py`. The second one is in GCP via Cloud Run.
+This project has two main running options. The first one is locally like any other Python project, running the script `main.py`. The second one is in GCP via [Google Cloud Run](https://cloud.google.com/run).
 
 ### [Option 1] Run locally
 
@@ -27,21 +27,13 @@ This running mode is intended for single time runs, runs with different paramete
 
 This running mode is intended for scheduling recurring runs (e.g.: once a week). For single time runs or if you are going to be changing parameters regularly, refer to Option 1.
 
-1. Clone the repository to your local machine (if you haven't already)
-    1. For that, you need to have Git installed in your machine and run the following command in a terminal:
-    ```bash
-    git clone https://github.com/google-marketing-solutions/topic-mine
-    ```
-2. Set up `config.json` file (if you haven't already)
-3. Run the `deploy.sh` script:
-    1. Open a terminal
-    2. Navigate using the `cd` command to the root folder of the project.
-    3. Check that you are in the right folder with the command `ls`. It should show a list of files and directories, and one of them should be `deploy.sh`
-    4. Grant execution permission to the script with the following command:
-    ```bash
-    chmod +x your_script.sh
-    ```
-    5. Run the deploy script with the following command:
+1. Clone the repository to Cloud Shell
+
+[![Open in Cloud Shell](https://gstatic.com/cloudssh/images/open-btn.svg)](https://shell.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https%3A%2F%2Fgithub.com%2Fgoogle-marketing-solutions%2Ftopic-mine&cloudshell_git_branch=main&cloudshell_open_in_editor=config.json)
+
+2. Set up `config.json` file that should be open and ready to edit after clicking the blue button above
+
+3. Run the deploy script with the following command in the terminal:
     ```bash
     ./deploy.sh
     ```
