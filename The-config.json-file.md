@@ -1,4 +1,4 @@
-This project requires a file called `config.json`, which contains important settings and credentials required for the program to function. There is a file included in the code called `config.json.example`. You can use that file as a baseline to change the parameters and then rename it to `config.json`.
+This project has a file called `config.json`, which contains important settings and credentials required for the program to function. Change the parameters accordingly.
 
 Here is an explanation of the `config.json` file with all its possible fields. Note that some of them are optional and recommended to be skipped.
 
