@@ -21,6 +21,7 @@ Here is an explanation of the `config.json` file with all its possible fields. N
 }
 ```
 
+
 ### Config.json file example
 
 This is the most basic `config.json` file example. It contains only the minimum required parameters for Topic Mine to function. Note that it is recommended that the parameters `login_customer_id` and `google_ads_developer_token` are included, and they are not present in this example.
