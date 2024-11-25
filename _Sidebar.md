@@ -3,6 +3,7 @@
   - [The config.json file][config]
   - [Authentication params][auth_params]
   - [Code highlights][code_highlights]
+  - [Gemini fine-tuning][ft]
   - [Installation / Deployment][deployment]
   - [Create a recurring job with Cloud Scheduler][scheduler]
 - API Reference
@@ -26,6 +27,7 @@
 [config]: https://github.com/google-marketing-solutions/topic-mine/wiki/The-config.json-file
 [auth_params]: https://github.com/google-marketing-solutions/topic-mine/wiki/Authentication-params
 [code_highlights]: https://github.com/google-marketing-solutions/topic-mine/wiki/Code-highlights
+[ft]: https://github.com/google-marketing-solutions/topic-mine/wiki/Gemini-fine%E2%80%90tuning-(advanced)
 [deployment]: https://github.com/google-marketing-solutions/topic-mine/wiki/Installation--%E2%80%90-Deployment
 [scheduler]: https://github.com/google-marketing-solutions/topic-mine/wiki/Create-a-recurring-job-with-Cloud-Scheduler
 [content]: https://github.com/google-marketing-solutions/topic-mine/wiki/Content-endpoint
