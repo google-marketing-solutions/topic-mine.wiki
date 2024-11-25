@@ -3,7 +3,7 @@
   - [The config.json file][config]
   - [Authentication params][auth_params]
   - [Code highlights][code_highlights]
-  - [Gemini fine-tuning][ft]
+  - [Gemini fine-tuning (advanced)][ft]
   - [Installation / Deployment][deployment]
   - [Create a recurring job with Cloud Scheduler][scheduler]
 - API Reference
