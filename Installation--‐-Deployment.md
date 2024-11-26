@@ -4,6 +4,8 @@ This project has two main running options. The first one is locally like any oth
 
 This running mode is intended for single time runs, runs with different parameters every time or for testing before deployment. If you are going to be running this project regularly with the same config, refer to Option 2.
 
+**Before starting:** Make sure you are logged into [gcloud CLI](https://cloud.google.com/sdk/gcloud) before running the following steps. But wait, do I also need a GCP account even if I'm not going to run it in GCP? Yes, the usage of Google APIs do require a GCP account regardless of the environment your code is going to run on.
+
 1. Clone the repository to your local machine (if you haven't already)
     1. For that, you need to have Git installed in your machine and run the following command in a terminal:
     ```bash
