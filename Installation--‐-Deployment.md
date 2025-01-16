@@ -12,7 +12,7 @@ This running mode is intended for single time runs, runs with different paramete
 
 #### GCP roles needed
 
-* **BigQuery Data Viewer** only if data is going to be retrieved from BigQuery (when using Google Trends or reading from a BigQuery table).
+* `BigQuery Data Viewer` (roles/bigquery.dataViewer) only if data is going to be retrieved from BigQuery (when using Google Trends or reading from a BigQuery table).
 
 #### Instructions
 
@@ -41,17 +41,11 @@ This running mode is intended for scheduling recurring runs (e.g.: once a week).
 
 #### GCP roles needed
 
-* **Cloud Run Admin** (run.admin) to create and deploy a new Cloud Run service
-* IAM
-  * iam.serviceAccounts.create (to create the service account that will be the one used by Topic Mine)
-  * iam.serviceAccounts.getIamPolicy (to see its current roles)
-  * iam.serviceAccounts.setIamPolicy (to modify its roles)
-  * iam.serviceAccounts.actAs (to invoke Cloud Run services from the service account)
-* Service
-  * serviceusage.services.enable (to enable the required APIs in the GCP project)
-* Scheduler (optional, only needed if creating a recurring Cloud Scheduler job)
-  * cloudscheduler.jobs.create (to create a Cloud Scheduler job)
-  * cloudscheduler.jobs.update (to edit it)
+* `Cloud Run Admin` (roles/run.admin) to create and deploy a new Cloud Run service
+* `Service Account Admin` (roles/iam.serviceAccountAdmin) to create the service account that will be the one used by Topic Mine and assign its corresponding roles, which are `roles/bigquery.dataViewer` and `roles/run.invoker`
+* `Service Usage Admin` (roles/serviceusage.serviceUsageAdmin) to enable the required APIs in the GCP project
+* `Cloud Scheduler Admin` (roles/cloudscheduler.admin) optional, only needed to create a recurring Cloud Scheduler job
+
 
 #### Instructions
 
