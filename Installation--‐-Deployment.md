@@ -40,3 +40,19 @@ This running mode is intended for scheduling recurring runs (e.g.: once a week).
     ./deploy.sh
     ```
 4. Share the spreadsheet(s) that are going to be used with the newly-created service account with edit permission. That service account is the one specified in the `config.json` file, and its full address can be retrieved from `Google Cloud Platform` -> `IAM & Admin` - > `Service Accounts` 
+
+#### Google Cloud Platform (GCP) roles needed
+
+* IAM
+  * iam.serviceAccounts.create (to create the service account that will be the one used by Topic Mine)
+  * iam.serviceAccounts.getIamPolicy (to see its current roles)
+  * iam.serviceAccounts.setIamPolicy (to modify its roles)
+  * iam.serviceAccounts.actAs (to invoke Cloud Run services from the service account)
+* Service
+  * serviceusage.services.enable (to enable the required APIs in the GCP project)
+  * run.services.create (to create the Cloud Run service)
+  * run.services.update (to edit it)
+* Scheduler (optional, only needed if creating a recurring Cloud Scheduler job)
+  * cloudscheduler.jobs.create (to create a Cloud Scheduler job)
+  * cloudscheduler.jobs.update (to edit it)
+
