@@ -1,10 +1,20 @@
 This project has two main running options. The first one is locally like any other Python project, running the script `main.py`. The second one is in GCP via [Google Cloud Run](https://cloud.google.com/run).
 
+### Google Cloud Platform (GCP) roles needed
+
+There are some GCP roles that are needed to run this project. Please reed the roles needed section for the running mode that you will be using.
+
 ### [Option 1] Run locally
 
 This running mode is intended for single time runs, runs with different parameters every time or for testing before deployment. If you are going to be running this project regularly with the same config, refer to Option 2.
 
-**Before starting:** Make sure you are logged into [gcloud CLI](https://cloud.google.com/sdk/gcloud) before running the following steps. But wait, do I also need a GCP account even if I'm not going to run it in GCP? Yes, the usage of Google APIs do require a GCP account regardless of the environment your code is going to run on.
+**Before starting:** Make sure you are logged into [gcloud CLI](https://cloud.google.com/sdk/gcloud) before running the following steps. Wait a minute! Do I also need a GCP account even if I'm not going to run it in GCP? Yes, the usage of Google APIs do require a GCP account regardless of the environment your code is going to run on.
+
+#### GCP roles needed
+
+* **BigQuery Data Viewer** only if data is going to be retrieved from BigQuery (when using Google Trends or reading from a BigQuery table).
+
+#### Instructions
 
 1. Clone the repository to your local machine (if you haven't already)
     1. For that, you need to have Git installed in your machine and run the following command in a terminal:
@@ -29,6 +39,22 @@ This running mode is intended for single time runs, runs with different paramete
 
 This running mode is intended for scheduling recurring runs (e.g.: once a week). For single time runs or if you are going to be changing parameters regularly, refer to Option 1.
 
+#### GCP roles needed
+
+* **Cloud Run Admin** (run.admin) to create and deploy a new Cloud Run service
+* IAM
+  * iam.serviceAccounts.create (to create the service account that will be the one used by Topic Mine)
+  * iam.serviceAccounts.getIamPolicy (to see its current roles)
+  * iam.serviceAccounts.setIamPolicy (to modify its roles)
+  * iam.serviceAccounts.actAs (to invoke Cloud Run services from the service account)
+* Service
+  * serviceusage.services.enable (to enable the required APIs in the GCP project)
+* Scheduler (optional, only needed if creating a recurring Cloud Scheduler job)
+  * cloudscheduler.jobs.create (to create a Cloud Scheduler job)
+  * cloudscheduler.jobs.update (to edit it)
+
+#### Instructions
+
 1. Clone the repository to Cloud Shell
 
 [![Open in Cloud Shell](https://gstatic.com/cloudssh/images/open-btn.svg)](https://shell.cloud.google.com/cloudshell/editor?cloudshell_git_repo=https%3A%2F%2Fgithub.com%2Fgoogle-marketing-solutions%2Ftopic-mine&cloudshell_git_branch=main&cloudshell_open_in_editor=config.json)
@@ -40,19 +66,4 @@ This running mode is intended for scheduling recurring runs (e.g.: once a week).
     ./deploy.sh
     ```
 4. Share the spreadsheet(s) that are going to be used with the newly-created service account with edit permission. That service account is the one specified in the `config.json` file, and its full address can be retrieved from `Google Cloud Platform` -> `IAM & Admin` - > `Service Accounts` 
-
-#### Google Cloud Platform (GCP) roles needed
-
-* IAM
-  * iam.serviceAccounts.create (to create the service account that will be the one used by Topic Mine)
-  * iam.serviceAccounts.getIamPolicy (to see its current roles)
-  * iam.serviceAccounts.setIamPolicy (to modify its roles)
-  * iam.serviceAccounts.actAs (to invoke Cloud Run services from the service account)
-* Service
-  * serviceusage.services.enable (to enable the required APIs in the GCP project)
-  * run.services.create (to create the Cloud Run service)
-  * run.services.update (to edit it)
-* Scheduler (optional, only needed if creating a recurring Cloud Scheduler job)
-  * cloudscheduler.jobs.create (to create a Cloud Scheduler job)
-  * cloudscheduler.jobs.update (to edit it)
 
