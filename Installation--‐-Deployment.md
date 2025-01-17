@@ -8,7 +8,7 @@ There are some GCP roles that are needed to run this project. Please read the ro
 
 This running mode is intended for single time runs, runs with different parameters every time or for testing before deployment. If you are going to be running this project regularly with the same config, refer to Option 2.
 
-**Before starting:** Make sure you are logged into [gcloud CLI](https://cloud.google.com/sdk/gcloud) before running the following steps. Wait a minute! Do I also need a GCP account even if I'm not going to run it in GCP? Yes, the usage of Google APIs do require a GCP account regardless of the environment your code is going to run on.
+**Before starting:** Make sure you are logged into [gCloud CLI](https://cloud.google.com/sdk/gcloud) and that you have [Application Default Credentials (ADC)](https://cloud.google.com/docs/authentication/set-up-adc-local-dev-environment) set up correctly before running the following steps. Wait a minute! Do I also need a GCP account even if I'm not going to run it in GCP? Yes, the usage of Google APIs do require a GCP account regardless of the environment your code is going to run on.
 
 #### GCP roles needed for the account that will be running the `main.py`
 
