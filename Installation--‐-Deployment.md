@@ -39,7 +39,7 @@ This running mode is intended for single time runs, runs with different paramete
 
 This running mode is intended for scheduling recurring runs (e.g.: once a week). For single time runs or if you are going to be changing parameters regularly, refer to Option 1.
 
-#### GCP roles needed
+#### GCP roles needed for the account that will be executing the deploy script
 
 * `Cloud Run Admin` (roles/run.admin) to create and deploy a new Cloud Run service
 * `Service Account Admin` (roles/iam.serviceAccountAdmin) to create the service account that will be the one used by Topic Mine and assign its corresponding roles, which are `roles/bigquery.dataViewer` and `roles/run.invoker`
