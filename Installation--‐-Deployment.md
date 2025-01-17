@@ -2,7 +2,7 @@ This project has two main running options. The first one is locally like any oth
 
 ### Google Cloud Platform (GCP) roles needed
 
-There are some GCP roles that are needed to run this project. Please reed the roles needed section for the running mode that you will be using.
+There are some GCP roles that are needed to run this project. Please read the roles needed section for the running mode that you will be using.
 
 ### [Option 1] Run locally
 
