@@ -12,7 +12,7 @@ This running mode is intended for single time runs, runs with different paramete
 
 #### GCP roles needed for the account that will be running the `main.py`
 
-* `BigQuery Data Viewer` (roles/bigquery.dataViewer) only if data is going to be retrieved from BigQuery (when using Google Trends or reading from a BigQuery table).
+* `BigQuery Data Admin` (roles/bigquery.dataAdmin) only if data is going to be retrieved from BigQuery (when using Google Trends or reading from a BigQuery table).
 
 #### Instructions
 
