@@ -20,10 +20,6 @@ gcloud auth application-default login --scopes "https://www.googleapis.com/auth/
 
 Wait a minute! Do I also need a GCP account even if I'm not going to run it in GCP? Yes, the usage of Google APIs do require a GCP account regardless of the environment your code is going to run on.
 
-#### GCP roles needed for the account that will be running the `main.py`
-
-* `BigQuery Data Admin` (roles/bigquery.dataAdmin) only if data is going to be retrieved from BigQuery (when using Google Trends or reading from a BigQuery table).
-
 #### Instructions
 
 1. Clone the repository to your local machine (if you haven't already)
