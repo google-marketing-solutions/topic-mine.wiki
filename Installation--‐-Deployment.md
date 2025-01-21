@@ -15,6 +15,8 @@ This running mode is intended for single time runs, runs with different paramete
 ```bash
 gcloud auth application-default login --scopes "https://www.googleapis.com/auth/adwords,https://www.googleapis.com/auth/bigquery,https://www.googleapis.com/auth/spreadsheets,https://www.googleapis.com/auth/drive,https://www.googleapis.com/auth/cloud-platform"
 ```
+3. Make sure the spreadsheet(s) that are going to be used are shared with the Google account that is logged in to GCP locally with edit permission.
+
 
 Wait a minute! Do I also need a GCP account even if I'm not going to run it in GCP? Yes, the usage of Google APIs do require a GCP account regardless of the environment your code is going to run on.
 
@@ -41,7 +43,6 @@ Wait a minute! Do I also need a GCP account even if I'm not going to run it in G
     ```bash
     python3 main.py
     ```
-4. Share the spreadsheet(s) that are going to be used with the Google account that is logged in to GCP locally with edit permission.
 
 ### [Option 2] Deploy in [Google Cloud Run](https://cloud.google.com/run)
 
