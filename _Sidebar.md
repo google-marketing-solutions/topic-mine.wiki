@@ -13,6 +13,7 @@
       - First term source config
         - [From Google Sheets][gs]
         - [From BigQuery][bq]
+        - [From List of Terms][lt]
       - Second term source config
         - [From Google Sheets][s_gs]
         - [From Google Trends][s_gt]
@@ -36,6 +37,7 @@
 [body_params]: https://github.com/google-marketing-solutions/topic-mine/wiki/Body-params
 [gs]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BGoogle-Sheets%5D-Body-params-for-first-term-config
 [bq]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BBigQuery%5D-Body-params-for-first-term-config
+[lt]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BList-of-terms%5D-Body-params-for-first-term-config
 [s_gs]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BGoogle-Sheets%5D-Body-params-for-second-term-config
 [s_gt]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BGoogle-Trends%5D-Body-params-for-second-term-config
 [s_bq]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BBigQuery%5D-Body-params-for-second-term-config
