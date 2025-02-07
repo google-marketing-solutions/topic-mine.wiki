@@ -1,0 +1,7 @@
+| Parameter                 | Required | Type   | Description                                            |
+|---------------------------|----------|--------|--------------------------------------------------------|
+| `project_id`              | Yes*     | string | Project id to run the query on                         |
+| `dataset`                 | Yes*     | string | Dataset to run the query on                            |
+| `table`                   | Yes*     | string | Table to run the query on                              |
+| `term_column`             | Yes*     | string | Term column in the table                               |
+| `term_description_column` | No       | string | Term description column in the table                   |
