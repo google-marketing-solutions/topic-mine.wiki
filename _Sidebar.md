@@ -16,7 +16,8 @@
       - Second term source config
         - [From Google Sheets][s_gs]
         - [From Google Trends][s_gt]
-        - [From Search Scout][s_ss]
+        - [From Google Trends][s_gt]
+        - [From BigQuery][s_bq]
       - Output config
         - [To SA360 or DV360][sa_dv]
         - [To ACS (DEPRECATED)][acs]
@@ -37,6 +38,7 @@
 [bq]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BBigQuery%5D-Body-params-for-first-term-config
 [s_gs]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BGoogle-Sheets%5D-Body-params-for-second-term-config
 [s_gt]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BGoogle-Trends%5D-Body-params-for-second-term-config
+[s_bq]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BBigQuery%5D-Body-params-for-second-term-config
 [s_ss]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BSearch-Scout%5D-Body-params-for-second-term-config
 [sa_dv]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BSA360-or-DV360%5D-body-params-for-output-configuration
 [acs]: https://github.com/google-marketing-solutions/topic-mine/wiki/%5BACS-(DEPRECATED)%5D-Body-params-for-output-config
