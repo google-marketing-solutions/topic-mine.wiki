@@ -31,7 +31,7 @@ The text input should be as close as the prompts that you will use as possible, 
 
 ## Using your fine tuned model in Topic Mine
 
-To use your fine-tuned model, simply specify the model name in the `config.json` file like this:
+To use your fine-tuned model, simply specify the model name in the body of the request like this:
 
 ```js
 {
