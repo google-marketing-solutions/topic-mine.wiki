@@ -4,7 +4,6 @@ Here is an explanation of the `config.json` file with all its possible fields. N
 
 ```json
 {
-    "advertiser": "Retailer name",
     "project_id": "Cloud project id - e.g.: my-project",
     "project_region": "Optional, recommended to skip - use only if another service deployment region other than us-central1 is preferred.",
     "client_id": "Optional, recommended to skip - use only if project-level authentication is preferred.",
@@ -13,11 +12,8 @@ Here is an explanation of the `config.json` file with all its possible fields. N
     "login_customer_id": "Optional, recommended to include - Your Google Ads customer id. See the project Wiki on Github, page Authentication params.",
     "google_ads_developer_token": "Optional, recommended to include - Your Google Ads developer token. See the project Wiki on Github, page Authentication params.",
     "gemini_api_key": "Optional, recommended to include - Your Gemini API key. See the project Wiki on Github, page Authentication params.",
-    "gemini_model": "Optional, recommended to skip - the Gemini model you want to use. Supported values: gemini-1.5-flash, gemini-1.5-flash-8b, gemini-1.5-pro. Defaults to gemini-1.5-flash.",
     "cloud_run_service": "Optional, recommended to skip - use only if another service name other than topic-mine is preferred.",
     "service_account_name": "Optional, recommended to skip - use only if another service account name other than topic-mine-service-account is preferred.",
-    "language": "ES",
-    "country": "Argentina"
 }
 ```
 
@@ -28,9 +24,6 @@ This is the most basic `config.json` file example. It contains only the minimum 
 
 ```json
 {
-    "advertiser": "My Store Name",
-    "project_id": "my-gcp-project-id",
-    "language": "ES",
-    "country": "Argentina",
+    "project_id": "my-gcp-project-id"
 }
 ```
