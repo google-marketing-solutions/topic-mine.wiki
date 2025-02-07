@@ -17,8 +17,8 @@
       - Second term source config
         - [From Google Sheets][s_gs]
         - [From Google Trends][s_gt]
-        - [From Google Trends][s_gt]
         - [From BigQuery][s_bq]
+        - [From Search Scout][s_ss]
       - Output config
         - [To SA360 or DV360][sa_dv]
         - [To ACS (DEPRECATED)][acs]
